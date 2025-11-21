@@ -1,8 +1,13 @@
+import { NavigationContainer } from '@react-navigation/native';
 import React from 'react';
-import { RootNavigator } from './src/navigations/RootNavigator';
+import ScreenStackNavigator from './src/navigations/ScreenStackNavigator';
 
 function App() {
-  return <RootNavigator />;
+  return (
+    <NavigationContainer>
+      <ScreenStackNavigator />
+    </NavigationContainer>
+  );
 }
 
 export default App;
