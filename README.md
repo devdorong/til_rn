@@ -456,6 +456,8 @@ export default App;
 
 ## 12. `오류 발생처리`
 
+- `Metoro Cli` 닫고 실행
+
 ### 12.1. 단계 1
 
 - 터미널에서 `android 폴더`
